@@ -16,7 +16,7 @@ A modern video chat and messaging app using React, TypeScript, Tailwind CSS, Nod
 If you haven't already:
 ```powershell
 # Replace with your repo URL if needed
-git clone <your-repo-url>
+git clone https://github.com/shayanhtml/Video-Chat-App
 cd webrtc
 ```
 
